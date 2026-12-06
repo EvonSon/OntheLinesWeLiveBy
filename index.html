@@ -230,14 +230,16 @@
             Glaciers in Switzerland are shrinking at a “mind-blowing” rate. A total of 10% of their ice volume has disappeared over a period of just two years as a combination of low snowfall and soaring temperatures cause unprecedented melting, according to figures released Thursday. In 2023, the country’s glaciers lost 4% of their total volume, according to data from the Swiss Commission for Cryosphere Observation of the Swiss Academy of Sciences.
         </p>
 
-        <img
-            class="territory-drag-image"
-            src="image/mountain1.png"
-            alt="Swiss glacier landscape"
-            draggable="false"
-            tabindex="0"
-            aria-label="Drag glacier image up or down"
-        >
+        <div class="territory-image-wrap">
+            <img
+                class="territory-drag-image"
+                src="image/mountain1.png"
+                alt="Swiss glacier landscape"
+                draggable="false"
+                tabindex="0"
+                aria-label="Drag or resize glacier image"
+            >
+        </div>
 
         <p class="section-text">
             This level melting is second only to the record set in 2022, when 6% of glaciers were destroyed. To put this into perspective, Swiss glaciers have lost as much ice over this two-year period as was lost over the three decades between 1960 and 1990. “The losses we’ve seen in 2022 and 2023 are simply mind-blowing and beyond everything we have experienced so far,” said Matthias Huss, head of the Swiss Glacier Monitoring Network (GLAMOS), an organization that collects and evaluates glacier data and works with the Swiss Academy of Sciences. “Even though glaciers have constantly and quickly been losing mass for many decades, this is a tremendous acceleration,” he told CNN, adding these extremes “would have been impossible without climate change.”
@@ -263,14 +265,13 @@
         <p class="section-text">
             The huge glacier melt of the last two years has stark implications. It “means a significant re-shaping of the high-alpine landscape,” Huss said. It is creating dangerous conditions with unstable rock threatening dangerous rockslides. Receding glaciers are also leading to grim discoveries. In July, the remains of a German mountain climber who went missing 37 years ago while hiking along Switzerland’s famous Matterhorn were recovered.
         </p>
+
     </div>
 </section>
 
 <!-- PEOPLE / DISTINCTION -->
 <section class="section">
     <div class="people-content">
-
-        <h2 class="people-title">DIS<br>TIN<br>CTI<br>ON</h2>
 
         <p class="section-text people-text">
             The way people occupy space is often shaped by their
@@ -377,7 +378,15 @@
             depending on whether it is performed by members of the
             privileged classes or the working classes.
         </p>
-
+        <!-- DISTINCTION IMAGES -->
+        <div class="people-images">
+            <img src="image/new1.png" alt="Distinction image 1">
+            <img src="image/new2.png" alt="Distinction image 2">
+            <img src="image/new3.png" alt="Distinction image 3">
+            <img src="image/new4.png" alt="Distinction image 4">
+            <img src="image/new5.png" alt="Distinction image 5">
+            <img src="image/new6.png" alt="Distinction image 6">
+        </div>
     </div>
 </section>
         <!-- PRIVACY -->
@@ -452,12 +461,8 @@
 
         <!-- GENERATION -->
         <section class="section generation-section">
-            <p class="section-text">
-                Generations are connected through the traditions, values, and memories passed down within families. Much of this inheritance is carried through everyday practices, shared experiences, and the knowledge learned from those who came before us. Family stories, customs, and personal belongings become ways of preserving the past and keeping earlier generations present in everyday life.
-            </p>
 
             <div class="generation-content">
-                <h2 class="territory-title">Quilts of Our Mothers</h2>
 
                 <p class="section-text">
                     “You girls are good at running a big broken field,”
@@ -466,6 +471,7 @@
                     brown, tapered eyes light up, radiating a childlike joy
                     she has yet to lose.
                 </p>
+                
 
                 <p class="section-text">
                     It is a bright and crisp January day when the family
@@ -510,6 +516,8 @@
                 <p class="section-text">“Is this long enough? Did we just screw up?”</p>
                 <p class="section-text">“Sh**!”</p>
 
+                <img class="quilt-image" src="image/qiult.jpg" alt="Quilt image 1">
+
                 <p class="section-text">
                     I settle into my designated couch corner surrounded by
                     pins, scissors, split pink threads, and reading glasses to
@@ -523,6 +531,7 @@
                     quickly if I want to be allowed to help with all the
                     embroidery work we have to do.
                 </p>
+
 
                 <p class="section-text">
                     My family’s oldest surviving quilt was passed down from
@@ -542,6 +551,8 @@
                     helped cook for hired hands.
                 </p>
 
+                <img class="quilt-image" src="image/quilt.jpg" alt="Quilt image 2">
+
                 <p class="section-text">
                     After Estelle passed away, her quilt was found in the
                     cedar chest at the foot of her daughter’s bed. A classic
@@ -553,6 +564,9 @@
                     evidently took pride in her work. She quilted ten stitches
                     to an inch and, to this day, her quilt bares no holes.
                 </p>
+                
+                <img class="quilt-image" src="image/Audrey-quilt.jpg" alt="Quilt image 2">
+
 
                 <p class="section-text">
                     The Delectable Mountains quilt pattern Estelle chose
@@ -584,24 +598,7 @@
     </main>
 
 <script>
-    /* DISTINCTION: make selected words grow or shrink on hover */
-document.querySelectorAll(
-    ".people-content .people-word-grow, .people-content .people-word-shrink"
-).forEach((word) => {
-    word.addEventListener("mouseenter", () => {
-        word.style.transform = word.classList.contains("people-word-grow")
-            ? "scale(3)"
-            : "scale(0.3)";
-        word.style.zIndex = "100";
-        word.style.position = "relative";
-    });
 
-    word.addEventListener("mouseleave", () => {
-        word.style.transform = "scale(1)";
-        word.style.zIndex = "";
-        word.style.position = "";
-    });
-});
     /* POLO: toggle between Persian and English */
     document.querySelectorAll(".polo-translation-toggle").forEach((passage) => {
         function toggleTranslation() {
