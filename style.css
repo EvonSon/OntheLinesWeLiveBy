@@ -162,6 +162,27 @@ body {
     font-weight: 700;
     z-index: 100;
 }
+
+/* ---------- PEOPLE IMAGES ---------- */
+
+.people-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    margin-top: 24px;
+}
+
+.people-images img {
+    display: block;
+    width: auto;
+    height: 90px;
+    max-width: 22%;
+    object-fit: contain;
+}
+
 /* ---------- PRIVACY FLIP IMAGES ---------- */
 
 .privacy-images {
@@ -263,4 +284,97 @@ body {
     .section {
         padding: 20px 14px;
     }
+}
+
+/* TERRITORY: subtle resize interaction indicator */
+.territory-drag-image {
+    position: relative;
+    cursor: grab;
+}
+
+/* Resize cursor near the right edge */
+.territory-drag-image:hover {
+    cursor: ew-resize;
+}
+
+/* Small visual indicator */
+.territory-drag-image::after {
+    content: "↔";
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    font-size: 16px;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+/* ---------- PEOPLE: PARAGRAPH HOVER ---------- */
+
+/* ---------- PEOPLE: PARAGRAPH HOVER ---------- */
+
+.people-content .people-text {
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 300;
+    cursor: default;
+    transition: font-size 0.3s ease,
+                font-weight 0.3s ease,
+                line-height 0.3s ease;
+}
+
+/* Enlarge the entire paragraph on hover */
+.people-content .people-text:hover {
+    font-size: 20px;
+    line-height: 1.05;
+    font-weight: 700;
+}
+
+/* Remove individual word effects */
+.people-content .people-word,
+.people-content .people-word-grow,
+.people-content .people-word-shrink {
+    display: inline;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    transform: none !important;
+    transition: none !important;
+    position: static !important;
+    z-index: auto !important;
+}
+
+/* PEOPLE: image hover enlargement */
+.people-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    margin-top: 24px;
+}
+
+.people-images img {
+    display: block;
+    width: auto;
+    height: 90px;
+    max-width: 22%;
+    object-fit: contain;
+    position: relative;
+    transition: transform 0.4s ease;
+    transform-origin: center;
+    cursor: pointer;
+}
+
+.people-images img:hover {
+    transform: scale(2.5);
+    z-index: 100;
+}
+/* ---------- GENERATION: QUILT IMAGES ---------- */
+
+.quilt-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 24px 0;
 }
